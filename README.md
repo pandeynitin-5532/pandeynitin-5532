@@ -49,7 +49,7 @@ const me = {
 > A platform where users submit code for programming problems and get it checked automatically against test cases.
 
 <a href="https://github.com/pandeynitin-5532/Online-judge">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=YOUR_USERNAME&repo=online-judge&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Online Judge repo card" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=pandeynitin-5532&repo=Online-judge&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Online Judge repo card" />
 </a>
 
 | Layer | Technology |
