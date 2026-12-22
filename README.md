@@ -4,12 +4,12 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/OPEN_TO_WORK-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
-
+<a href="https://github.com/pandeynitin-5532/pandeynitin-5532/blob/main/resume.pdf">
+  <img src="https://img.shields.io/badge/OPEN_TO_WORK-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
+</a>
 <br/><br/>
 
 <!-- Upload photo1.png and photo2.png to this repo, or delete these two lines -->
-<img src="./photo1.jpeg" height="175" alt="Photo 1" />&nbsp;&nbsp;&nbsp;
 
 
 <br/>
