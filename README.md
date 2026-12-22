@@ -10,7 +10,7 @@
 
 <!-- Upload photo1.png and photo2.png to this repo, or delete these two lines -->
 <img src="./photo1.png" height="175" alt="Photo 1" />&nbsp;&nbsp;&nbsp;
-<img src="./photo2.png" height="175" alt="Photo 2" />
+
 
 <br/>
 
@@ -63,23 +63,6 @@ const me = {
 
 ---
 
-### 🔹 Mini Git(in progress)
-
-> A simplified version control system that recreates core Git ideas to track changes in files.
-
-<a href="https://github.com/pandeynitin-5532/mini-git">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=YOUR_USERNAME&repo=mini-git&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Mini Git repo card" />
-</a>
-
-| Layer | Technology |
-|---|---|
-| Language | C++ |
-| Core Concepts | Hashing, File Handling, Commits, Branching |
-
-🔗 **Code:** [github.com/pandeynitin-5532/mini-git](https://github.com/pandeynitin-5532/mini-git)
-
----
-
 ## 🛠️ Tech Stack
 
 **Languages**<br/>
@@ -102,7 +85,7 @@ const me = {
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=pandeynitin-5532E&background=2f3441&ring=2563eb&fire=2563eb&border=2563eb&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=8aa4c8&currStreakLabel=8ecad6&dates=c9d1d9" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=pandeynitin-5532&background=2f3441&ring=2563eb&fire=2563eb&border=2563eb&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=8aa4c8&currStreakLabel=8ecad6&dates=c9d1d9" alt="Contribution streak" />
 
 </div>
 
