@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://github.com/pandeynitin-5532/pandeynitin-5532/blob/main/resume.pdf">
+<a href="https://github.com/pandeynitin-5532/pandeynitin-5532/blob/main/Nitin_PandeyResume.pdf">
   <img src="https://img.shields.io/badge/OPEN_TO_WORK-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
 </a>
 <br/><br/>
