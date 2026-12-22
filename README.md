@@ -1,16 +1,126 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**pandeynitin-5532/pandeynitin-5532** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&color=2563EB&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Python+%2F+Flask+%2B+React" alt="Typing headline" />
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
+
+<br/><br/>
+
+<!-- Upload photo1.png and photo2.png to this repo, or delete these two lines -->
+<img src="./photo1.png" height="175" alt="Photo 1" />&nbsp;&nbsp;&nbsp;
+<img src="./photo2.png" height="175" alt="Photo 2" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=pandeynitin-5532&label=Profile+Views&color=2563eb" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/pandeynitin-5532?label=Followers&color=2563eb" alt="Followers" />
+
+</div>
+
+---
+
+## 🧑‍💻 Who I Am
+
+```js
+const me = {
+  name: "NITIN PANDEY",
+  title: "CS Student at VIT",
+  stack: {
+    languages: ["C++", "Python", "Java", "JavaScript"],
+    frontend:  ["React"],
+    backend:   ["Node.js", "Express.js"],
+    databases: ["MongoDB"],
+    tools:     ["Git", "GitHub"],
+  },
+  projects: ["Online Judge", "Mini Git"],
+  status: "Building, learning, shipping 🚀",
+  openTo: "Software Developer roles",
+};
+```
+
+---
+
+## 🚀 Featured Projects
+
+### 🔹 Online Judge
+
+> A platform where users submit code for programming problems and get it checked automatically against test cases.
+
+<a href="https://github.com/pandeynitin-5532/Online-judge">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=YOUR_USERNAME&repo=online-judge&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Online Judge repo card" />
+</a>
+
+| Layer | Technology |
+|---|---|
+| Language | C++ / Python / Java |
+| Frontend | React |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+
+🔗 **Code:** [github.com/pandeynitin-5532/Online-judge](https://github.com/pandeynitin-5532/Online-judge)
+
+---
+
+### 🔹 Mini Git(in progress)
+
+> A simplified version control system that recreates core Git ideas to track changes in files.
+
+<a href="https://github.com/pandeynitin-5532/mini-git">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=YOUR_USERNAME&repo=mini-git&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Mini Git repo card" />
+</a>
+
+| Layer | Technology |
+|---|---|
+| Language | C++ |
+| Core Concepts | Hashing, File Handling, Commits, Branching |
+
+🔗 **Code:** [github.com/pandeynitin-5532/mini-git](https://github.com/pandeynitin-5532/mini-git)
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js" alt="Languages" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react" alt="Frontend" />
+
+**Backend & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github" alt="Backend and tools" />
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=pandeynitin-5532&show_icons=true&bg_color=2f3441&title_color=2563eb&icon_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="GitHub stats" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pandeynitin-5532&layout=compact&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Most used languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=pandeynitin-5532E&background=2f3441&ring=2563eb&fire=2563eb&border=2563eb&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=8aa4c8&currStreakLabel=8ecad6&dates=c9d1d9" alt="Contribution streak" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pandeynitin-5532&bg_color=0d1117&color=c9d1d9&line=2563eb&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+
+---
+
+## 🔗 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/nitin-pandey-40238931b/"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/nitin_pandey1985/"><img src="https://img.shields.io/badge/INSTAGRAM-2563EB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2563eb&height=100&section=footer" alt="Footer wave" />
