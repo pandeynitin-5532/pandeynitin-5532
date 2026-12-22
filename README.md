@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=800&color=2563EB&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Frontend+%2B+Backend+Developer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;REST+API+Builder;C%2B%2B+Programmer;Problem+Solver+%26+DSA+Enthusiast;Building+Scalable+Web+Apps;Currently+working+on+Mini+Git;Open+to+Work" alt="Typing headline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=800&color=2563EB&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Frontend+%2B+Backend+Developer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;REST+API+Builder;C%2B%2B+Programmer;Problem+Solver+%26+DSA+Enthusiast;Building+Scalable+Web+Apps;" alt="Typing headline" />
 
 <br/>
 
