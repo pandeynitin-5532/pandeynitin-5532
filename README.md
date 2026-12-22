@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&color=2563EB&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Python+%2F+Flask+%2B+React" alt="Typing headline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Nitin+Pandey;Computer+Science+Student+at+VIT;Full+Stack+Developer;MERN+Stack+%2B+C%2B%2B;Building+an+Online+Judge;Currently+working+on+Mini+Git;Open+to+Work" alt="Typing headline" />
 
 <br/>
 
