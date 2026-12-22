@@ -9,7 +9,7 @@
 <br/><br/>
 
 <!-- Upload photo1.png and photo2.png to this repo, or delete these two lines -->
-<img src="./photo1.png" height="175" alt="Photo 1" />&nbsp;&nbsp;&nbsp;
+<img src="./photo1.jpeg" height="175" alt="Photo 1" />&nbsp;&nbsp;&nbsp;
 
 
 <br/>
