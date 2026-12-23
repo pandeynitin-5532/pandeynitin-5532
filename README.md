@@ -62,8 +62,30 @@ const me = {
 🔗 **Code:** [github.com/pandeynitin-5532/Online-judge](https://github.com/pandeynitin-5532/Online-judge)
 
 ---
+ SemGit (Mini Git)
+ 
+> A version control system written in JavaScript from scratch, without invoking Git or using a Git library. For JavaScript files, it can merge functions, classes and imports by name, reducing avoidable conflicts.
+<a href="https://github.com/pandeynitin-5532/semgit">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=pandeynitin-5532&repo=semgit&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Semgit repo card" />
+</a>
+ 
+| Layer | Technology |
+|---|---|
+| Language | JavaScript |
+| Runtime | Node.js 18+ |
+| Diff & Merge | Myers diff, three-way merge |
+| Code Parsing | @babel/parser |
+ 
+**Features:** commits, branches, tags, reset, merge, cherry-pick, blame and a web-based commit graph.
+ 
+**Benchmark:** matched the expected result in all 32 test cases of a fixed merge benchmark.
+ 
+🔗 **Code:** [github.com/pandeynitin-5532/semGit](https://github.com/pandeynitin-5532/semGit)
+
+----
 
 ## 🛠️ Tech Stack
+
 
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=cpp,python,java,js" alt="Languages" />
@@ -73,7 +95,6 @@ const me = {
 
 **Backend & Tools**<br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github" alt="Backend and tools" />
-
 ---
 
 ## 📊 GitHub Stats
