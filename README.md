@@ -88,8 +88,8 @@ const me = {
 
 > An IPv4 learning toolkit that shows how subnetting works, with a subnet calculator, bit diagram, classful vs classless comparison, VLSM allocator and IPv4 header analyzer.
 
-<a href="https://github.com/pandeynitin-5532/REPO_NAME">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=pandeynitin-5532&repo=REPO_NAME&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb&v=2" alt="Subnetting Visualizer repo card" />
+<a href="https://github.com/pandeynitin-5532/subnetting ">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=pandeynitin-5532&repo=subnetting &bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb&v=2" alt="Subnetting Visualizer repo card" />
 </a>
 
 | Layer | Technology |
