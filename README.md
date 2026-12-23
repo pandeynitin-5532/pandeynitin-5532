@@ -66,7 +66,7 @@ const me = {
  
 > A version control system written in JavaScript from scratch, without invoking Git or using a Git library. For JavaScript files, it can merge functions, classes and imports by name, reducing avoidable conflicts.
 <a href="https://github.com/pandeynitin-5532/semgit">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=pandeynitin-5532&repo=semgit&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb" alt="Semgit repo card" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=pandeynitin-5532&repo=semgit&bg_color=2f3441&title_color=2563eb&text_color=c9d1d9&border_color=2563eb&v=2" alt="Semgit repo card" />
 </a>
  
 | Layer | Technology |
