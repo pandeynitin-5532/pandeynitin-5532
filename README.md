@@ -103,11 +103,14 @@
 <!-- repositories -->
 <h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
 <div align="center">
-  <a href="https://github.com/pandeynitin-5532/Online-judge"><img width="49%" alt="Online Judge" src="https://github-readme-stats.vercel.app/api/pin/?username=pandeynitin-5532&repo=Online-judge&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
-  <a href="https://github.com/pandeynitin-5532/semgit"><img width="49%" alt="Semgit" src="https://github-readme-stats.vercel.app/api/pin/?username=pandeynitin-5532&repo=semgit&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
+  <a href="https://github.com/pandeynitin-5532/Online-judge"><img width="49%" alt="Online Judge" src="https://github-readme-stats-khaki-six-10.vercel.app/api/pin/?username=pandeynitin-5532&repo=Online-judge&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
+  <a href="https://github.com/pandeynitin-5532/semgit"><img width="49%" alt="Semgit" src="https://github-readme-stats-khaki-six-10.vercel.app/api/pin/?username=pandeynitin-5532&repo=semgit&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
   <br />
-  <a href="https://github.com/pandeynitin-5532/Leetcode_sol"><img width="49%" alt="Leetcode Solutions" src="https://github-readme-stats.vercel.app/api/pin/?username=pandeynitin-5532&repo=Leetcode_sol&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
-  <a href="https://github.com/pandeynitin-5532/subnetting"><img width="49%" alt="Subnetting" src="https://github-readme-stats.vercel.app/api/pin/?username=pandeynitin-5532&repo=subnetting&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
+  <a href="https://github.com/pandeynitin-5532/docsearch"><img width="49%" alt="DocSearch" src="https://github-readme-stats-khaki-six-10.vercel.app/api/pin/?username=pandeynitin-5532&repo=docsearch&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
+  <a href="https://github.com/pandeynitin-5532/portfolio"><img width="49%" alt="Portfolio" src="https://github-readme-stats-khaki-six-10.vercel.app/api/pin/?username=pandeynitin-5532&repo=portfolio&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
+  <br />
+  <a href="https://github.com/pandeynitin-5532/Leetcode_sol"><img width="49%" alt="Leetcode Solutions" src="https://github-readme-stats-khaki-six-10.vercel.app/api/pin/?username=pandeynitin-5532&repo=Leetcode_sol&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
+  <a href="https://github.com/pandeynitin-5532/subnetting"><img width="49%" alt="Subnetting" src="https://github-readme-stats-khaki-six-10.vercel.app/api/pin/?username=pandeynitin-5532&repo=subnetting&theme=react&border_color=61dafb&border_radius=10&description_lines_count=3" /></a>
 </div>
 
 <h4 align="center">
